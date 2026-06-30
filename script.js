@@ -45,7 +45,16 @@ function updateTaskCount() {
 
 // Render tasks
 function renderTasks() {
-    todoList.innerHTML = ""; // clear old list
+    todoList.innerHTML = "";
+
+    if (tasks.length === 0) {
+        const empty = document.createElement("li");
+        empty.className = "empty-state";
+        empty.textContent = "Your list is empty. Add a task above!";
+        todoList.appendChild(empty);
+        updateTaskCount();
+        return;
+    }
 
     tasks.forEach((task) => {
         const li = document.createElement("li");

@@ -74,3 +74,9 @@ h1 {
     text-decoration: line-through;
     opacity: 0.6;
 }
+#todo-list li.empty-state {
+    justify-content: center;
+    color: #888888;
+    font-style: italic;
+    cursor: default;
+}

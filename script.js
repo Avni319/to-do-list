@@ -1,6 +1,7 @@
 const todoInput = document.getElementById("todo-input");
 const addTaskBtn = document.getElementById("add-task-btn");
 const todoList = document.getElementById("todo-list");
+const taskCount = document.getElementById("task-count");
 
 // Load tasks from localStorage
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
@@ -31,6 +32,14 @@ function addTask() {
         saveTasks();
         renderTasks();
     }
+}
+
+function updateTaskCount() {
+    const total = tasks.length;
+    const done = tasks.filter((t) => t.completed).length;
+    taskCount.textContent = total === 0
+        ? "No tasks yet"
+        : `${done} of ${total} task${total === 1 ? "" : "s"} completed`;
 }
 
 // Render tasks
@@ -68,6 +77,8 @@ function renderTasks() {
 
         todoList.appendChild(li);
     });
+
+    updateTaskCount();
 }
 
 // Save to localStorage

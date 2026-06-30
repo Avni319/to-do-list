@@ -17,6 +17,12 @@ h1 {
     text-align: center;
     margin-bottom: 20px;
 }
+.task-count {
+    text-align: center;
+    color: #aaaaaa;
+    margin: 0 0 16px;
+    font-size: 0.9rem;
+}
 .input-container {
     display: flex;
     justify-content: space-between;

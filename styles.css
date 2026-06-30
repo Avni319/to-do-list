@@ -64,4 +64,7 @@ h1 {
 #todo-list li .delete-btn:hover {
     background-color: #c82333;
 }
-
+#todo-list li.completed span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}

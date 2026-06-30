@@ -29,6 +29,7 @@ function addTask() {
 
         tasks.push(task);
         todoInput.value = "";
+        todoInput.focus();
         saveTasks();
         renderTasks();
     }
